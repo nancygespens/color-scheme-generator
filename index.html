@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Scheme Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Control Panel -->
+        <div class="control-panel">
+            <!-- Color picker input -->
+            <input type="color" id="colorPicker" value="#FF5A5A" class="color-input">
+
+            <!-- Custom dropdown for scheme selection -->
+            <div class="dropdown">
+                <button class="dropdown-btn" id="dropdownBtn">
+                    <span id="selectedScheme">Monochrome</span>
+                    <svg class="dropdown-arrow" id="dropdownArrow" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </button>
+
+                <!-- Dropdown menu -->
+                <div class="dropdown-menu" id="dropdownMenu">
+                    <button class="dropdown-item active" data-value="monochrome">
+                        Monochrome
+                        <svg class="checkmark" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                        </svg>
+                    </button>
+                    <button class="dropdown-item" data-value="monochrome-dark">Monochrome-dark</button>
+                    <button class="dropdown-item" data-value="monochrome-light">Monochrome-light</button>
+                    <button class="dropdown-item" data-value="analogic">Analogic</button>
+                    <button class="dropdown-item" data-value="complement">Complement</button>
+                    <button class="dropdown-item" data-value="analogic-complement">Analogic-complement</button>
+                    <button class="dropdown-item" data-value="triad">Triad</button>
+                </div>
+            </div>
+
+            <!-- Generate button -->
+            <button class="generate-btn" id="generateBtn">Get color scheme</button>
+        </div>
+
+        <!-- Colors Display -->
+        <div class="colors-container" id="colorsContainer">
+            <!-- Color cards will be dynamically generated here -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
