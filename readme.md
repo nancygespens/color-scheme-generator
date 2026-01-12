@@ -1,5 +1,8 @@
 # Color Scheme Generator 🎨
 
+[![Demo](https://github.com/user-attachments/assets/60ddaf89-2d84-468b-97d4-dd081453381e)](https://serene-gelato-1b6580.netlify.app/)
+
+> Click the image to view the demo. The link will open in the current tab (press `Ctrl + Click` or `Cmd + Click` to open in a new tab).
 
 ## Description
 
